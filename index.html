@@ -1,0 +1,817 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <link
+      rel="icon"
+      type="image/png"
+      href="data:image/png;base64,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"
+    />
+    <title>WebScreens</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --bg: #e9eaf2;
+        --panel: #fff;
+        --ink: #1b1d33;
+        --soft: #5d607c;
+        --line: #d3d5e4;
+        --accent: #4a47c9;
+        --tint: #ececff;
+        --rec: #d92d45;
+      }
+      @media (prefers-color-scheme: dark) {
+        :root {
+          --bg: #12131f;
+          --panel: #1c1e30;
+          --ink: #eceefa;
+          --soft: #a2a5c3;
+          --line: #31344e;
+          --accent: #8c89ff;
+          --tint: #2a2b52;
+        }
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+        background: var(--bg);
+        color: var(--ink);
+        font:
+          15px/1.5 "Segoe UI Variable",
+          "Segoe UI",
+          system-ui,
+          sans-serif;
+      }
+      main {
+        max-width: 1280px;
+        margin: auto;
+        padding: 24px 20px;
+      }
+      h1 {
+        font-size: 1.35rem;
+        margin: 0 0 14px;
+      }
+      .stage {
+        position: relative;
+        height: min(60vh, 580px);
+        background: #090a12;
+        border-radius: 16px;
+        overflow: hidden;
+        border: 3px solid transparent;
+      }
+      .stage video {
+        width: 100%;
+        height: 100%;
+        object-fit: contain;
+      }
+      .empty {
+        position: absolute;
+        inset: 0;
+        display: grid;
+        place-content: center;
+        color: #9a9dbb;
+        pointer-events: none;
+      }
+      .stage:has(video[src]) .empty,
+      .live .empty {
+        display: none;
+      }
+      #time {
+        position: absolute;
+        top: 12px;
+        left: 12px;
+        padding: 4px 12px;
+        border-radius: 99px;
+        background: #000b;
+        color: #fff;
+        font-weight: 600;
+        font-variant-numeric: tabular-nums;
+        display: none;
+      }
+      .live .stage {
+        border-color: var(--rec);
+      }
+      .live #time {
+        display: block;
+      }
+      #time::before {
+        content: "";
+        display: inline-block;
+        width: 9px;
+        height: 9px;
+        margin-right: 8px;
+        border-radius: 50%;
+        background: var(--rec);
+      }
+      #opts {
+        display: grid;
+        grid-template-columns: repeat(3, 1fr);
+        gap: 10px;
+        margin-top: 14px;
+      }
+      @media (max-width: 600px) {
+        #opts {
+          grid-template-columns: 1fr;
+        }
+      }
+      #opts label {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 8px;
+        padding: 14px;
+        border-radius: 12px;
+        background: var(--panel);
+        border: 1px solid var(--line);
+        cursor: pointer;
+        font-weight: 600;
+      }
+      #opts label:has(:checked) {
+        background: var(--tint);
+        border-color: var(--accent);
+      }
+      #opts label:has(:disabled) {
+        opacity: 0.55;
+        cursor: default;
+      }
+      #opts input {
+        appearance: none;
+        flex: none;
+        margin: 0;
+        width: 34px;
+        height: 20px;
+        border-radius: 99px;
+        background: radial-gradient(circle at 10px 10px, #fff 7px, transparent 8px) var(--soft);
+        cursor: inherit;
+      }
+      #opts input:checked {
+        background: radial-gradient(circle at 24px 10px, #fff 7px, transparent 8px) var(--accent);
+      }
+      .row {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 10px;
+        margin-top: 18px;
+      }
+      button,
+      a.btn {
+        font: 600 15px inherit;
+        font-family: inherit;
+        padding: 12px 24px;
+        border-radius: 99px;
+        border: 1px solid var(--line);
+        background: var(--panel);
+        color: var(--ink);
+        cursor: pointer;
+        text-decoration: none;
+      }
+      #start {
+        background: var(--rec);
+        border-color: var(--rec);
+        color: #fff;
+        min-width: 200px;
+      }
+      #save {
+        background: var(--accent);
+        border-color: var(--accent);
+        color: var(--bg);
+      }
+      button:hover:enabled,
+      a.btn:hover {
+        filter: brightness(1.08);
+      }
+      button:disabled {
+        opacity: 0.4;
+        cursor: default;
+      }
+      :focus-visible {
+        outline: 3px solid var(--accent);
+        outline-offset: 2px;
+      }
+      [hidden] {
+        display: none !important;
+      }
+      #msg {
+        text-align: center;
+        color: var(--soft);
+        max-width: 60ch;
+        margin: 14px auto 0;
+      }
+      header {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        margin-bottom: 14px;
+      }
+      header h1 {
+        margin: 0;
+      }
+      header button {
+        padding: 8px 18px;
+      }
+      .item {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        gap: 12px;
+        padding: 10px 0;
+        border-bottom: 1px solid var(--line);
+      }
+      .item button {
+        min-width: 120px;
+        padding: 8px 16px;
+      }
+      h2 {
+        font-size: 1.05rem;
+        margin: 24px 0 6px;
+      }
+      #themes {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px;
+      }
+      #themes button[aria-pressed="true"] {
+        border-color: var(--accent);
+        background: var(--tint);
+      }
+      :root[data-theme="light"] {
+        color-scheme: light;
+        --bg: #e9eaf2;
+        --panel: #fff;
+        --ink: #1b1d33;
+        --soft: #5d607c;
+        --line: #d3d5e4;
+        --accent: #4a47c9;
+        --tint: #ececff;
+      }
+      :root[data-theme="dark"] {
+        color-scheme: dark;
+        --bg: #12131f;
+        --panel: #1c1e30;
+        --ink: #eceefa;
+        --soft: #a2a5c3;
+        --line: #31344e;
+        --accent: #8c89ff;
+        --tint: #2a2b52;
+      }
+      :root[data-theme="ocean"] {
+        color-scheme: dark;
+        --bg: #071c24;
+        --panel: #0e2c37;
+        --ink: #e2f6f8;
+        --soft: #8fbac2;
+        --line: #1e4a58;
+        --accent: #3fd0c9;
+        --tint: #12454b;
+      }
+      :root[data-theme="forest"] {
+        color-scheme: dark;
+        --bg: #111a14;
+        --panel: #1a271e;
+        --ink: #e9f3e8;
+        --soft: #9db5a0;
+        --line: #31473a;
+        --accent: #8fd16a;
+        --tint: #28422a;
+      }
+      :root[data-theme="sunset"] {
+        color-scheme: light;
+        --bg: #ffe9e0;
+        --panel: #fff8f5;
+        --ink: #3b1830;
+        --soft: #80546f;
+        --line: #efc5bd;
+        --accent: #b32f6b;
+        --tint: #ffdbe6;
+      }
+      #maker {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 10px 16px;
+        align-items: center;
+        margin-top: 14px;
+      }
+      #maker label {
+        display: flex;
+        align-items: center;
+        gap: 6px;
+      }
+      #tname {
+        font: inherit;
+        padding: 8px 10px;
+        border-radius: 8px;
+        border: 1px solid var(--line);
+        background: var(--panel);
+        color: var(--ink);
+      }
+      input[type="color"] {
+        width: 44px;
+        height: 32px;
+        padding: 0;
+        border: 0;
+        background: none;
+        cursor: pointer;
+      }
+      #sizes {
+        background: var(--panel);
+        border: 1px solid var(--line);
+        border-radius: 12px;
+        padding: 14px;
+        margin-bottom: 14px;
+      }
+      #presets,
+      #customsize {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 8px;
+        align-items: center;
+      }
+      #customsize {
+        margin-top: 12px;
+      }
+      #sizes button {
+        padding: 8px 14px;
+      }
+      #presets button[aria-pressed="true"] {
+        border-color: var(--accent);
+        background: var(--tint);
+      }
+      input[type="number"] {
+        width: 90px;
+        font: inherit;
+        padding: 6px 8px;
+        border-radius: 8px;
+        border: 1px solid var(--line);
+        background: var(--panel);
+        color: var(--ink);
+      }
+      ::-webkit-scrollbar {
+        width: 14px;
+        height: 14px;
+      }
+      ::-webkit-scrollbar-track {
+        background: var(--bg);
+      }
+      ::-webkit-scrollbar-thumb {
+        background: var(--accent);
+        border-radius: 99px;
+        border: 3px solid var(--bg);
+      }
+      ::-webkit-scrollbar-thumb:hover {
+        border-width: 1px;
+      }
+    </style>
+  </head>
+  <body>
+    <main>
+      <header>
+        <h1>
+          <img
+            src="data:image/png;base64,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"
+            alt=""
+            width="34"
+            height="34"
+            style="vertical-align: middle; margin-right: 10px"
+          />WebScreens
+        </h1>
+        <span
+          ><button id="sizebtn" title="Video size" aria-label="Video size">
+            <svg
+              width="20"
+              height="20"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              style="vertical-align: middle"
+            >
+              <rect x="3" y="4" width="18" height="12" rx="2" />
+              <path d="M8 20h8M12 16v4" />
+            </svg>
+          </button>
+          <button id="gear">Settings</button></span
+        >
+      </header>
+      <div id="sizes" hidden>
+        <div id="presets"></div>
+        <div id="customsize">
+          <label
+            >Width
+            <input type="number" id="vw" min="16" max="3840" step="2" placeholder="1280" /></label
+          ><label
+            >Height
+            <input type="number" id="vh" min="16" max="3840" step="2" placeholder="720" /></label
+          ><button id="usesize">Use this size</button>
+        </div>
+      </div>
+      <div id="home">
+        <div class="stage">
+          <video id="view" playsinline muted></video>
+          <div class="empty">Your preview appears here</div>
+          <span id="time">00:00</span>
+        </div>
+        <div id="opts">
+          <label>System audio <input type="checkbox" id="sys" /></label>
+          <label>Microphone <input type="checkbox" id="mic" /></label>
+          <label>Camera <input type="checkbox" id="cam" /></label>
+        </div>
+        <div class="row">
+          <button id="start">Start recording</button>
+          <button id="pause" disabled>Pause</button>
+          <button id="stop" disabled>Stop</button>
+          <a class="btn" id="save" hidden>Save recording</a>
+        </div>
+        <p id="msg" role="status"></p>
+      </div>
+      <div id="settings" hidden>
+        <h2>Theme</h2>
+        <div id="themes"></div>
+        <div id="maker">
+          <label>Name <input id="tname" maxlength="20" placeholder="My theme" /></label>
+          <label>Background <input type="color" id="c-bg" value="#1a1025" /></label>
+          <label>Panels <input type="color" id="c-panel" value="#2a1b3d" /></label>
+          <label>Text <input type="color" id="c-ink" value="#f4ecff" /></label>
+          <label>Accent <input type="color" id="c-accent" value="#c084fc" /></label>
+          <button id="add">Save theme</button>
+          <button id="del" hidden>Delete this theme</button>
+        </div>
+        <h2>Keyboard shortcuts</h2>
+        <p id="hint">
+          Click a shortcut, then press the new keys. Backspace clears it. Shortcuts work while this
+          window is focused.
+        </p>
+        <div id="keys"></div>
+        <div class="row"><button id="reset">Restore defaults</button></div>
+      </div>
+    </main>
+    <script>
+      const $ = (id) => document.getElementById(id),
+        view = $("view");
+      let rec,
+        streams = [],
+        ac,
+        worker,
+        clock,
+        secs = 0,
+        url;
+      const say = (t) => ($("msg").textContent = t);
+      function setBusy(on) {
+        $("start").disabled = on;
+        $("pause").disabled = $("stop").disabled = !on;
+        document
+          .querySelectorAll("#opts input,#sizes button,#sizes input")
+          .forEach((i) => (i.disabled = on));
+        document.body.classList.toggle("live", on);
+      }
+      async function play(s) {
+        const v = document.createElement("video");
+        v.muted = true;
+        v.srcObject = s;
+        await v.play();
+        return v;
+      }
+      function cleanup() {
+        streams.forEach((s) => s.getTracks().forEach((t) => t.stop()));
+        streams = [];
+        worker && worker.terminate();
+        worker = null;
+        ac && ac.close();
+        ac = null;
+        clearInterval(clock);
+        view.srcObject = null;
+        setBusy(false);
+        $("pause").textContent = "Pause";
+      }
+      function stop() {
+        if (rec && rec.state !== "inactive") rec.stop();
+      }
+      $("start").onclick = async () => {
+        const want = {
+          screen: true,
+          sys: $("sys").checked,
+          mic: $("mic").checked,
+          cam: $("cam").checked,
+        };
+        setBusy(true);
+        $("stop").disabled = $("pause").disabled = true;
+        $("save").hidden = true;
+        view.removeAttribute("src");
+        view.controls = false;
+        view.muted = true;
+        try {
+          let scr, cam, mic;
+          if (want.screen) {
+            scr = await navigator.mediaDevices.getDisplayMedia({
+              video: { frameRate: 30 },
+              audio: want.sys,
+            });
+            streams.push(scr);
+          }
+          if (want.cam) {
+            cam = await navigator.mediaDevices.getUserMedia({
+              video: { width: 1280, height: 720 },
+            });
+            streams.push(cam);
+          }
+          if (want.mic) {
+            mic = await navigator.mediaDevices.getUserMedia({
+              audio: { echoCancellation: true, noiseSuppression: true },
+            });
+            streams.push(mic);
+          }
+          const tracks = [];
+          if (scr) {
+            const sv = await play(scr),
+              cv = cam && (await play(cam)),
+              c = document.createElement("canvas"),
+              g = c.getContext("2d");
+            // Encoders can leave green edges on odd sizes, so use a fixed multiple of 16.
+            c.width = cfg.size ? cfg.size[0] : sv.videoWidth & ~15;
+            c.height = cfg.size ? cfg.size[1] : sv.videoHeight & ~15;
+            const draw = () => {
+              g.fillStyle = "#000";
+              g.fillRect(0, 0, c.width, c.height);
+              const s = Math.min(c.width / sv.videoWidth, c.height / sv.videoHeight),
+                W = sv.videoWidth * s,
+                H = sv.videoHeight * s;
+              g.drawImage(sv, (c.width - W) / 2, (c.height - H) / 2, W, H);
+              if (!cv) return;
+              const w = c.width / 4,
+                h = (w * cv.videoHeight) / cv.videoWidth,
+                m = c.width / 80;
+              g.drawImage(cv, m, m, w, h);
+            };
+            draw();
+            // A worker timer keeps drawing while this window is in the background.
+            worker = new Worker(
+              URL.createObjectURL(new Blob(["setInterval(()=>postMessage(0),33)"])),
+            );
+            worker.onmessage = draw;
+            tracks.push(c.captureStream(30).getVideoTracks()[0]);
+          } else if (cam) tracks.push(cam.getVideoTracks()[0]);
+          const audio = [scr, mic].filter((s) => s && s.getAudioTracks().length);
+          if (audio.length) {
+            ac = new AudioContext();
+            await ac.resume();
+            const out = ac.createMediaStreamDestination();
+            audio.forEach((s) =>
+              ac.createMediaStreamSource(new MediaStream(s.getAudioTracks())).connect(out),
+            );
+            tracks.push(out.stream.getAudioTracks()[0]);
+          }
+          const video = !!(scr || cam);
+          const types = video
+            ? ["video/mp4;codecs=avc1,mp4a.40.2", "video/webm;codecs=vp9,opus", "video/webm"]
+            : ["audio/webm", "audio/mp4"];
+          const type = types.find((t) => MediaRecorder.isTypeSupported(t));
+          const chunks = [],
+            mixed = new MediaStream(tracks);
+          rec = new MediaRecorder(mixed, { mimeType: type });
+          rec.ondataavailable = (e) => e.data.size && chunks.push(e.data);
+          rec.onstop = () => {
+            cleanup();
+            const blob = new Blob(chunks, { type: rec.mimeType });
+            url && URL.revokeObjectURL(url);
+            url = URL.createObjectURL(blob);
+            view.src = url;
+            view.muted = false;
+            view.controls = true;
+            const a = $("save");
+            a.href = url;
+            a.hidden = false;
+            a.download =
+              "recording-" +
+              new Date().toISOString().slice(0, 19).replace(/:/g, "-") +
+              (rec.mimeType.includes("mp4") ? ".mp4" : ".webm");
+            say("");
+          };
+          streams.forEach((s) => s.getVideoTracks().forEach((t) => (t.onended = stop)));
+          if (video) {
+            view.srcObject = mixed;
+            view.play();
+          }
+          rec.start(1000);
+          secs = 0;
+          $("time").textContent = "00:00";
+          clock = setInterval(() => {
+            if (rec.state !== "recording") return;
+            secs++;
+            $("time").textContent =
+              String((secs / 60) | 0).padStart(2, "0") + ":" + String(secs % 60).padStart(2, "0");
+          }, 1000);
+          $("stop").disabled = $("pause").disabled = false;
+          say(
+            want.sys && scr && !scr.getAudioTracks().length
+              ? 'Recording without system audio. To include it, turn on "Also share audio" in the share window next time.'
+              : "",
+          );
+        } catch (e) {
+          cleanup();
+          say(
+            "Could not start: " +
+              e.message +
+              ". Allow the screen, microphone or camera when asked, or switch off the one you don’t have.",
+          );
+        }
+      };
+      $("pause").onclick = () => {
+        const p = rec.state === "recording";
+        p ? rec.pause() : rec.resume();
+        $("pause").textContent = p ? "Resume" : "Pause";
+      };
+      $("stop").onclick = stop;
+      onbeforeunload = (e) => {
+        if (rec && rec.state !== "inactive") e.preventDefault();
+      };
+
+      const DEF = {
+        theme: "system",
+        keys: { start: "Alt+R", pause: "Alt+P", stop: "Alt+S", save: "Alt+D", gear: "Alt+," },
+      };
+      const NAMES = {
+        start: "Start recording",
+        pause: "Pause or resume",
+        stop: "Stop",
+        save: "Save recording",
+        gear: "Open or close settings",
+      };
+      let cfg = structuredClone(DEF),
+        waiting = null;
+      try {
+        const c = JSON.parse(localStorage.getItem("recorder"));
+        if (c)
+          cfg = {
+            theme: c.theme || "system",
+            keys: { ...DEF.keys, ...c.keys },
+            custom: c.custom || [],
+            size: c.size,
+          };
+      } catch (e) {}
+      if (cfg.keys.start === "R") cfg.keys.start = DEF.keys.start;
+      if (cfg.keys.pause === "P") cfg.keys.pause = DEF.keys.pause;
+      for (const [i, old] of [
+        ["stop", "S"],
+        ["save", "D"],
+        ["gear", ","],
+      ])
+        if (cfg.keys[i] === old) cfg.keys[i] = DEF.keys[i];
+      cfg.custom = cfg.custom || [];
+      const PARTS = ["bg", "panel", "ink", "accent"];
+      const mine = () => cfg.custom.find((t) => "custom:" + t.name === cfg.theme);
+      function paint() {
+        const r = document.documentElement,
+          t = mine();
+        r.dataset.theme = cfg.theme;
+        r.style.cssText = "";
+        $("del").hidden = !t;
+        if (!t) return;
+        PARTS.forEach((k) => r.style.setProperty("--" + k, t[k]));
+        const mix = (k, n) =>
+          r.style.setProperty(
+            "--" + k,
+            `color-mix(in srgb,${k === "tint" ? t.accent : t.ink} ${n}%,${t.panel})`,
+          );
+        mix("soft", 70);
+        mix("line", 22);
+        mix("tint", 20);
+        const n = parseInt(t.bg.slice(1), 16);
+        r.style.colorScheme =
+          (n >> 16) * 0.3 + ((n >> 8) & 255) * 0.59 + (n & 255) * 0.11 < 128 ? "dark" : "light";
+      }
+      const PRESETS = [
+        ["Match screen", null],
+        ["1080p (1920 × 1080)", [1920, 1080]],
+        ["720p (1280 × 720)", [1280, 720]],
+        ["480p (848 × 480)", [848, 480]],
+        ["Vertical (1080 × 1920)", [1080, 1920]],
+        ["Square (1080 × 1080)", [1080, 1080]],
+        ["4:3 (1440 × 1080)", [1440, 1080]],
+      ];
+      function apply() {
+        paint();
+        $("presets").replaceChildren(
+          ...PRESETS.map(([name, s]) => {
+            const b = document.createElement("button");
+            b.textContent = name;
+            b.setAttribute("aria-pressed", String(s) === String(cfg.size || null));
+            b.onclick = () => {
+              cfg.size = s;
+              apply();
+            };
+            return b;
+          }),
+        );
+        $("vw").value = cfg.size ? cfg.size[0] : "";
+        $("vh").value = cfg.size ? cfg.size[1] : "";
+        try {
+          localStorage.setItem("recorder", JSON.stringify(cfg));
+        } catch (e) {}
+        $("themes").replaceChildren(
+          ...[
+            "system",
+            "light",
+            "dark",
+            "ocean",
+            "forest",
+            "sunset",
+            ...cfg.custom.map((t) => "custom:" + t.name),
+          ].map((t) => {
+            const b = document.createElement("button");
+            b.textContent = t.startsWith("custom:") ? t.slice(7) : t[0].toUpperCase() + t.slice(1);
+            b.setAttribute("aria-pressed", t === cfg.theme);
+            b.onclick = () => {
+              cfg.theme = t;
+              apply();
+            };
+            return b;
+          }),
+        );
+        $("keys").replaceChildren(
+          ...Object.keys(NAMES).map((id) => {
+            const d = document.createElement("div"),
+              b = document.createElement("button");
+            d.className = "item";
+            d.textContent = NAMES[id];
+            b.textContent = waiting === id ? "Press keys…" : cfg.keys[id] || "None";
+            b.onclick = () => {
+              waiting = id;
+              apply();
+            };
+            d.append(b);
+            return d;
+          }),
+        );
+      }
+      function page(open) {
+        waiting = null;
+        $("settings").hidden = !open;
+        $("sizes").hidden = true;
+        $("home").hidden = open;
+        $("gear").textContent = open ? "Back" : "Settings";
+        apply();
+      }
+      $("gear").onclick = () => page($("settings").hidden);
+      $("reset").onclick = () => {
+        cfg = { ...structuredClone(DEF), custom: cfg.custom };
+        waiting = null;
+        apply();
+      };
+      $("sizebtn").onclick = () => {
+        if (!$("settings").hidden) page(false);
+        $("sizes").hidden = !$("sizes").hidden;
+      };
+      $("usesize").onclick = () => {
+        const s = ["vw", "vh"].map((i) =>
+          Math.min(3840, Math.max(16, Math.round($(i).value / 2) * 2)),
+        );
+        if ($("vw").value && $("vh").value) {
+          cfg.size = s;
+          apply();
+        }
+      };
+      $("add").onclick = () => {
+        const name = $("tname").value.trim() || "My theme",
+          t = { name };
+        PARTS.forEach((k) => (t[k] = $("c-" + k).value));
+        cfg.custom = [...cfg.custom.filter((x) => x.name !== name), t];
+        cfg.theme = "custom:" + name;
+        apply();
+      };
+      $("del").onclick = () => {
+        cfg.custom = cfg.custom.filter((t) => t !== mine());
+        cfg.theme = "system";
+        apply();
+      };
+      addEventListener("keydown", (e) => {
+        if (["tname", "vw", "vh"].includes(e.target.id)) return;
+        if (["Control", "Alt", "Shift", "Meta", "Tab"].includes(e.key)) return;
+        const k =
+          (e.ctrlKey ? "Ctrl+" : "") +
+          (e.altKey ? "Alt+" : "") +
+          (e.shiftKey ? "Shift+" : "") +
+          (e.metaKey ? "Meta+" : "") +
+          (e.key === " " ? "Space" : e.key.length === 1 ? e.key.toUpperCase() : e.key);
+        if (waiting) {
+          e.preventDefault();
+          if (e.key !== "Escape") {
+            const v = e.key === "Backspace" ? "" : k;
+            for (const i in cfg.keys) if (cfg.keys[i] === v) cfg.keys[i] = "";
+            cfg.keys[waiting] = v;
+          }
+          waiting = null;
+          return apply();
+        }
+        const id = Object.keys(cfg.keys).find((i) => cfg.keys[i] === k);
+        if (!id || e.repeat || (!$("settings").hidden && id !== "gear")) return;
+        e.preventDefault();
+        const b = $(id);
+        if (!b.disabled && !b.hidden) b.click();
+      });
+      apply();
+    </script>
+  </body>
+</html>
