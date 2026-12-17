@@ -42,6 +42,6 @@ Settings includes System, Light, Dark, Ocean, Forest and Sunset. You can also ma
 
 ## Troubleshooting
 
-- **Windows protected your PC:** the `.exe` isn't code-signed. If you trust where you got it, click **More info**, then **Run anyway**.
+- **Windows protected your PC:** the `.exe` isn't code-signed. You can check it, click **More info**, then **Run anyway**.
 - **Recording won't start:** allow screen, microphone and camera access when asked, or switch off a device you don't have.
 - **No system audio:** turn on audio sharing in the share window. Not every browser and share type supports it.
