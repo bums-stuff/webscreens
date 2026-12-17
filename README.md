@@ -8,7 +8,6 @@ WebScreens is a simple screen recorder that runs in Microsoft Edge or Google Chr
 |---|---|
 | `WebScreens.html` | The whole app in one file. Open it in Edge or Chrome. |
 | `WebScreens.exe` | A 64-bit Windows launcher that opens the app in its own window. It needs Edge or Chrome. |
-| `logo.png` | The app logo. |
 
 ## How to record
 
